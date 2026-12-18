@@ -1,0 +1,10 @@
+streamlit
+numpy
+pandas
+SimpleITK
+scipy
+scikit-image
+pyradiomics
+scikit-learn==1.7.2
+joblib
+openpyxl
